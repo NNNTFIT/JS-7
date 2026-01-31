@@ -4,22 +4,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Challenge 7</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="section1"></section>
-    <section class="section2"></section>
-    <section class="section3"></section>
-    <section class="section4"></section>
-    <section class="section5"></section>
-    <section class="section6"></section>
-    <section class="section7"></section>
-    <section class="section8"></section>
-    <section class="section9"></section>
-    <section class="section10"></section>
-    <section class="section11"></section>
-    <section class="section12"></section>
-    <section class="section13"></section>
-    <section class="section14"></section>
-    <section class="section15"></section>
+    <section class="section1">
+        <div class="section-container" >
+            <h1 class="tittle">Câu 1</h1>
+            <button class="btn" onclick="C1()" >CLICK ME</button>
+            <p class="section-text" id="text1" >Khi nhấn nút dòng này mất sau 2s</p>
+        </div>
+    </section>
+    <section class="section2">
+        <div class="section-container" >
+            <h1 class="tittle">Câu 2</h1>
+            <button class="btn" onclick="C2()" >CLICK ME</button>
+            <p class="section-text" id="text2" >Khi nhấn nút dòng này sẽ mờ sau 2s</p>
+        </div>
+    </section>
+    <section class="section3">
+        <div class="section-container" >
+            <h1 class="tittle">Câu 3</h1>
+            <button class="btn" onclick="C3()" >CLICK ME</button>
+            <p class="section-text" id="element" >Nội dung hiện tại</p>
+        </div>
+    </section>
+    <section class="section4">
+        <div class="section-container">
+            <h1 class="tittle">Câu 4</h1>
+            <h1 class="title1">Tiêu đề 1</h1>
+            <h1 class="title1">Tiêu đề 2</h1>
+            <h1 class="title1">Tiêu đề 3</h1>
+            <h1 class="title1">Tiêu đề 4</h1>
+            <h1 class="title2">Tiêu đề 5</h1>
+            <h1 class="title2">Tiêu đề 6</h1>
+            <button class="btn" onclick="C4()" >CLICK ME</button>
+        </div>
+    </section>
+    <section class="section5">
+        <div class="section-container">
+            <h1 class="tittle">Câu 5</h1>
+            <button class="btn" onclick="C5()" >Nhấn để đổi màu nền</button>
+        </div>
+    </section>
+    <section class="section6">
+        <div class="section-container">
+            <h1 class="tittle">Câu 6</h1>
+            <button class="btn btn6" onclick="C6()" id="btn-6" >CLICK ME</button>
+        </div>
+    </section>
+    <section class="section7">
+        <div class="section-container">
+            <h1 class="tittle">Câu 7</h1>
+            <input type="text" class="inp" id="inp-7">
+            <button class="btn" onclick="C7()" >CLICK ME</button>
+            <p class="section-text" id="text-7" ></p>
+        </div>
+    </section>
+    <section class="section8">
+        <div class="section-container">
+            <h1 class="tittle">Câu 8</h1>
+            <input type="text" class="inp" id="inp-8" placeholder="A, B, A, A, A">
+            <button class="btn" onclick="C8()">CLICK ME</button>
+            <p class="section-text" id="text-8"></p>
+        </div>
+    </section>
+    <section class="section9">
+        <div class="section-container">
+            <h1 class="tittle">Câu 9</h1>
+            <input type="text" class="inp" id="inp-9" placeholder="Nhập số, vd: 135">
+            <button class="btn" onclick="C9()">CLICK ME</button>
+            <p class="section-text" id="text-9"></p>
+        </div>
+    </section>
+    <section class="section10">
+        <div class="section-container">
+            <h1 class="tittle">Câu 10</h1>
+            <input type="text" class="inp" id="inp-10-text" placeholder="Nhập chuỗi">
+            <input type="text" class="inp" class="inp" id="inp-10-c1" placeholder="Ký tự 1">
+            <input type="text" class="inp" id="inp-10-c2" placeholder="Ký tự 2">
+            <button class="btn" onclick="C10()">CLICK ME</button>
+            <p class="section-text" id="text-10"></p>
+        </div>
+    </section>
+    <section class="section11">
+        <div class="section-container">
+            <h1 class="tittle">Câu 11</h1>
+            <input type="text" class="inp" id="inp-11" placeholder="Nhập số, vd: 110">
+            <button class="btn" onclick="C11()">CLICK ME</button>
+            <p class="section-text" id="text-11"></p>
+        </div>
+    </section>
+    <section class="section12">
+        <div class="section-container">
+            <h1 class="tittle">Câu 12</h1>
+            <input type="text" class="inp" id="inp-12" placeholder="VD: Hello World">
+            <button class="btn" onclick="C12()">CLICK ME</button>
+            <p class="section-text" id="text-12"></p>
+        </div>
+    </section>
+    <section class="section13">
+        <div class="section-container">
+            <h1 class="tittle">Câu 13</h1>
+            <input type="text" class="inp" id="inp-13" placeholder="Nhập chuỗi, vd: legolas">
+            <button class="btn" onclick="C13()">CLICK ME</button>
+            <p class="section-text" id="text-13"></p>
+        </div>
+    </section>
+    <section class="section14">
+        <div class="section-container">
+            <h1 class="tittle">Câu 14</h1>
+            <input type="text" class="inp" id="inp-14" placeholder='VD: cow, pig, cow, cow'>
+            <button class="btn" onclick="C14()">CLICK ME</button>
+            <p class="section-text" id="text-14"></p>
+        </div>
+    </section>
+    <section class="section15">
+        <div class="section-container">
+            <h1 class="tittle">Câu 15</h1>
+            <input type="text" class="inp" id="inp-15" placeholder="Nhập chuỗi, vd: dodo">
+            <button class="btn" onclick="C15()">CLICK ME</button>
+            <p class="section-text" id="text-15"></p>
+        </div>
+    </section>
+    <script src="main.js"></script>
 </body>
 </html>
